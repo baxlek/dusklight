@@ -226,6 +226,7 @@ struct UserSettings {
         ConfigVar<bool> autoSave;
         ConfigVar<bool> enhancedMapMenus;
         ConfigVar<bool> aimingReticle;
+        ConfigVar<bool> noHitStun;
 
         // Preferences
         ConfigVar<bool> enableMirrorMode;
@@ -237,6 +238,7 @@ struct UserSettings {
         ConfigVar<bool> enableControllerToasts;
         ConfigVar<bool> enableDiscordPresence;
         ConfigVar<MenuScaling> menuScalingMode;
+        ConfigVar<bool> noActorDistanceCull;
 
         // Graphics
         ConfigVar<BloomMode> bloomMode;
